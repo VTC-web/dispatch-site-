@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navette Paris Aéroports - Service de Navette Fiable</title>
+  <meta name="description" content="Navette Paris Aéroports offre des transferts fiables vers CDG, Orly et Beauvais, 7j/7 pour particuliers et professionnels. Réservez maintenant!" />
+  <meta name="language" content="fr" />
+  <meta property="og:title" content="Navette Paris Aéroports - Service de Navette Fiable" />
+  <meta property="og:description" content="Navette Paris Aéroports offre des transferts fiables vers CDG, Orly et Beauvais, 7j/7 pour particuliers et professionnels. Réservez maintenant!" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Navette Paris Aéroports - Service de Navette Fiable" />
+  <meta name="twitter:description" content="Navette Paris Aéroports offre des transferts fiables vers CDG, Orly et Beauvais, 7j/7 pour particuliers et professionnels. Réservez maintenant!" />
+
+  <link rel="icon" type="image/png" href="/favicon-paper-plane.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link id="google-fonts-link" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;family=Roboto:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/8e98006f77.js" crossorigin="anonymous"></script>
+
+  <!-- Tailwind CDN (used in original) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --accent-color: #ffcc00;
+      --accent2-color: #009933;
+      --accent3-color: #cc3300;
+      --accent4-color: #330066;
+      --primary-color: #003366;
+      --dark-text-color: #333333;
+      --gray-text-color: #666666;
+      --button-padding-x: 12px;
+      --button-padding-y: 10px;
+      --font-family-body: 'Roboto', sans-serif;
+      --light-text-color: #ffffff;
+      --dark-border-color: #333333;
+      --light-border-color: #cccccc;
+      --font-family-heading: 'Poppins', sans-serif;
+      --button-rounded-radius: 4px;
+      --dark-background-color: #002244;
+      --light-background-color: #cce6ff;
+      --medium-background-color: #99ccff;
+      --primary-button-text-color: #ffffff;
+      --secondary-button-bg-color: #f0f8ff;
+      --secondary-button-text-color: #003366;
+      --primary-button-hover-bg-color: #004080;
+      --primary-button-hover-text-color: #f0f8ff;
+      --secondary-button-hover-bg-color: #bfdcff;
+      --secondary-button-hover-text-color: #003366;
+    }
+
+    html, body { height: 100%; }
+    body { font-family: var(--font-family-body); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .frame-root { min-height: 100%; }
+  </style>
+</head>
+
+<body class="h-full bg-white">
+
+  <div class="frame-root">
+
+    <!-- ======== HEADER ======== -->
+    <header id="global-header" class="code-section bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-28">
+          <a href="#s7wfn" class="flex-shrink-0">
+            <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/08a55c3a-0674-447e-27b1-c5b3a70e7200/publicContain"
+                 alt="Navette Aéroport Paris" class="h-28 py-2">
+          </a>
+
+          <nav class="hidden lg:flex items-center space-x-8">
+            <a href="#ss1syii" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium transition-colors">Services</a>
+            <a href="#sgsn4e" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium transition-colors">About Us</a>
+            <a href="#spe2bcn" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium transition-colors">Pricing</a>
+            <a href="#reservation" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium transition-colors">Contact &amp; Reservation</a>
+            <a href="#reservation" class="bg-[var(--primary-color)] text-[var(--primary-button-text-color)] px-6 py-3 rounded hover:bg-[var(--primary-button-hover-bg-color)] transition-colors font-semibold">Reserve Your Ride</a>
+          </nav>
+
+          <button id="mobileMenuToggle" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden p-2 rounded-md text-[var(--gray-text-color)] hover:text-[var(--primary-color)] hover:bg-gray-100 focus:outline-none">
+            <span class="sr-only">Ouvrir le menu</span>
+            <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <nav id="mobileMenu" class="hidden lg:hidden pb-4" aria-hidden="true">
+          <div class="flex flex-col space-y-3">
+            <a href="#ss1syii" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium py-2 transition-colors">Services</a>
+            <a href="#sgsn4e" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium py-2 transition-colors">About Us</a>
+            <a href="#spe2bcn" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium py-2 transition-colors">Pricing</a>
+            <a href="#reservation" class="text-[var(--gray-text-color)] hover:text-[var(--primary-color)] font-medium py-2 transition-colors">Contact &amp; Reservation</a>
+            <a href="#reservation" class="bg-[var(--primary-color)] text-[var(--primary-button-text-color)] px-6 py-3 rounded hover:bg-[var(--primary-button-hover-bg-color)] transition-colors font-semibold text-center mt-2">Reserve Your Ride</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ======== HERO ======== -->
+    <section id="s7wfn" class="code-section relative min-h-screen flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/bd6fbec9-a21f-4445-72cd-9d07dce60000/public"
+             alt="Rear view of male traveler standing with suitcase waiting for taxi at outside airport – travel concept"
+             class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-[var(--dark-background-color)] via-[var(--primary-color)] to-transparent opacity-90"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="text-white">
+            <h1 class="font-[var(--font-family-heading)] text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+              Navette Paris Aéroports – Vos transferts aéroport en toute sérénité
+            </h1>
+            <p class="text-lg sm:text-xl mb-8 text-[var(--light-background-color)] leading-relaxed">
+              Service de navette fiable vers CDG, Orly et Beauvais – Disponible 7j/7 pour particuliers et professionnels.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 mb-10">
+              <a href="#reservation" class="bg-[var(--accent-color)] text-[var(--dark-text-color)] px-8 py-4 rounded-lg hover:bg-yellow-500 transition-all font-bold text-lg text-center shadow-xl transform hover:scale-105">
+                ✅ Réserver une navette
+              </a>
+              <a href="tel:+33767748185" class="bg-white text-[var(--primary-color)] px-8 py-4 rounded-lg hover:bg-gray-100 transition-all font-bold text-lg text-center shadow-xl transform hover:scale-105">
+                📞 Appeler maintenant
+              </a>
+            </div>
+          </div>
+          <div class="hidden lg:block">
+            <div class="bg-white bg-opacity-95 backdrop-blur-lg rounded-2xl shadow-2xl p-8">
+              <div class="flex items-center mb-6">
+                <i class="fas fa-star text-[var(--accent-color)] text-2xl mr-2"></i>
+                <span class="text-2xl font-bold text-[var(--dark-text-color)]">4,6 / 5</span>
+                <span class="text-[var(--gray-text-color)] ml-2">(33 avis)</span>
+              </div>
+              <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">
+                Réservation rapide
+              </h3>
+              <ul class="space-y-4 mb-6">
+                <li class="flex items-start"><i class="fas fa-check-circle text-[var(--accent2-color)] text-xl mr-3 mt-1"></i> <span class="text-[var(--gray-text-color)]">Prise en charge à domicile</span></li>
+                <li class="flex items-start"><i class="fas fa-check-circle text-[var(--accent2-color)] text-xl mr-3 mt-1"></i> <span class="text-[var(--gray-text-color)]">Suivi de vol en temps réel</span></li>
+                <li class="flex items-start"><i class="fas fa-check-circle text-[var(--accent2-color)] text-xl mr-3 mt-1"></i> <span class="text-[var(--gray-text-color)]">Assistance bagages incluse</span></li>
+                <li class="flex items-start"><i class="fas fa-check-circle text-[var(--accent2-color)] text-xl mr-3 mt-1"></i> <span class="text-[var(--gray-text-color)]">Paiement sécurisé</span></li>
+              </ul>
+              <div class="bg-[var(--light-background-color)] rounded-lg p-4">
+                <p class="text-sm text-[var(--dark-text-color)] font-medium">
+                  <i class="fas fa-map-marker-alt text-[var(--primary-color)] mr-2"></i>
+                  17 Rue de la Renardière, 93100 Montreuil
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10">
+        <div class="animate-bounce text-white"><i class="fas fa-chevron-down text-3xl"></i></div>
+      </div>
+    </section>
+
+    <!-- ================= FORMULAIRE DE RÉSERVATION ================= -->
+    <section id="reservation" class="py-20 bg-gray-100 px-4">
+      <div class="max-w-xl mx-auto bg-white rounded-xl shadow-lg p-8">
+        <h2 class="text-3xl font-bold text-center mb-6">Réserver une navette</h2>
+        <form onsubmit="sendWhatsApp(event)" class="space-y-4">
+          <input id="nom" type="text" placeholder="Nom" required class="w-full border p-3 rounded">
+          <input id="tel" type="tel" placeholder="Téléphone" required class="w-full border p-3 rounded">
+          <input id="date" type="date" required class="w-full border p-3 rounded">
+          <input id="heure" type="time" required class="w-full border p-3 rounded">
+          <select id="aeroport" required class="w-full border p-3 rounded">
+            <option value="">Choisir l’aéroport</option>
+            <option>CDG</option>
+            <option>Orly</option>
+            <option>Beauvais</option>
+          </select>
+          <input id="depart" type="text" placeholder="Adresse de départ" required class="w-full border p-3 rounded">
+          <input id="arrivee" type="text" placeholder="Adresse d’arrivée" required class="w-full border p-3 rounded">
+          <button type="submit" class="w-full bg-yellow-400 text-black font-bold py-3 rounded">Envoyer la réservation</button>
+        </form>
+      </div>
+    </section>
+
+<script>
+function sendWhatsApp(e) {
+  e.preventDefault();
+  const nom = document.getElementById("nom").value;
+  const tel = document.getElementById("tel").value;
+  const date = document.getElementById("date").value;
+  const heure = document.getElementById("heure").value;
+  const aeroport = document.getElementById("aeroport").value;
+  const depart = document.getElementById("depart").value;
+  const arrivee = document.getElementById("arrivee").value;
+  const message = `Nouvelle réservation :
+Nom : ${nom}
+Téléphone : ${tel}
+Date : ${date}
+Heure : ${heure}
+Aéroport : ${aeroport}
+Départ : ${depart}
+Arrivée : ${arrivee}`;
+  const url = `https://wa.me/33767748185?text=${encodeURIComponent(message)}`;
+  window.open(url, "_blank");
+}
+</script>
+
+
+    <!-- ======== ABOUT / PRESENTATION ======== -->
+    <section id="sgsn4e" class="code-section py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Left Column - Image -->
+          <div class="relative">
+            <div class="rounded-2xl overflow-hidden shadow-2xl">
+              <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/406290b4-9e19-4f1c-9f01-44376238ea00/public"
+                   alt="Asian male taxi driver driving a taxi" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Floating Badge -->
+            <div class="absolute -bottom-6 -right-6 bg-[var(--accent-color)] text-[var(--dark-text-color)] rounded-2xl p-6 shadow-2xl transform hover:scale-105 transition-transform">
+              <div class="text-center">
+                <p class="text-4xl font-bold">7j/7</p>
+                <p class="text-sm font-semibold">Disponible</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column - Content -->
+          <div>
+            <div class="inline-block bg-[var(--light-background-color)] text-[var(--primary-color)] px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              ✨ À PROPOS DE NOUS
+            </div>
+
+            <h2 class="font-[var(--font-family-heading)] text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] mb-6 leading-tight">
+              Votre solution de transport vers les aéroports parisiens
+            </h2>
+
+            <p class="text-lg text-[var(--gray-text-color)] mb-6 leading-relaxed">
+              Navette Paris Aéroports est une entreprise spécialisée dans le transport de passagers vers tous les aéroports de Paris et d'Île-de-France.
+            </p>
+
+            <p class="text-lg text-[var(--gray-text-color)] mb-8 leading-relaxed">
+              Nous assurons des transferts sûrs, ponctuels et confortables pour les particuliers, familles, touristes et professionnels.
+            </p>
+
+            <!-- Key Points -->
+            <div class="space-y-4 mb-8">
+              <div class="flex items-start">
+                <div class="bg-[var(--primary-color)] rounded-full p-2 mr-4 flex-shrink-0">
+                  <i class="fas fa-shield-alt text-white text-lg"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[var(--dark-text-color)] mb-1">Service fiable et sécurisé</h4>
+                  <p class="text-[var(--gray-text-color)]">Chauffeurs professionnels et véhicules régulièrement entretenus</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="bg-[var(--primary-color)] rounded-full p-2 mr-4 flex-shrink-0">
+                  <i class="fas fa-map-marked-alt text-white text-lg"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[var(--dark-text-color)] mb-1">Couverture complète d'Île-de-France</h4>
+                  <p class="text-[var(--gray-text-color)]">Service disponible depuis Montreuil et toute la région parisienne</p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="bg-[var(--primary-color)] rounded-full p-2 mr-4 flex-shrink-0">
+                  <i class="fas fa-headset text-white text-lg"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[var(--dark-text-color)] mb-1">Support client dédié</h4>
+                  <p class="text-[var(--gray-text-color)]">Équipe disponible pour répondre à toutes vos questions</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 gap-6">
+              <div class="bg-[var(--light-background-color)] rounded-xl p-6 text-center">
+                <p class="text-3xl font-bold text-[var(--primary-color)] mb-2">📍</p>
+                <p class="text-sm text-[var(--gray-text-color)]">17 Rue de la Renardière, 93100 Montreuil</p>
+              </div>
+              <div class="bg-[var(--light-background-color)] rounded-xl p-6 text-center">
+                <p class="text-3xl font-bold text-[var(--primary-color)] mb-2">⭐ 4,6/5</p>
+                <p class="text-sm text-[var(--gray-text-color)]">33 avis clients</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SERVICES GRID ======== -->
+    <section id="ss1syii" class="code-section py-20 bg-gradient-to-b from-[var(--light-background-color)] to-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <div class="inline-block bg-[var(--primary-color)] text-white px-4 py-2 rounded-full text-sm font-semibold mb-4">🚐 NOS SERVICES</div>
+          <h2 class="font-[var(--font-family-heading)] text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] mb-4">Des solutions de transport adaptées à tous vos besoins</h2>
+          <p class="text-lg text-[var(--gray-text-color)] max-w-3xl mx-auto">Transferts aéroports, gares et déplacements professionnels – Un service complet pour vos voyages</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--primary-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-plane-departure text-[var(--primary-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Navette CDG</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Transferts vers et depuis l'Aéroport Charles-de-Gaulle avec suivi de vol en temps réel pour garantir votre ponctualité.</p>
+            <a href="/services" class="text-[var(--primary-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--accent2-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-plane-arrival text-[var(--accent2-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Navette Orly</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Service de navette fiable et confortable vers l'Aéroport d'Orly pour vos départs et arrivées sans stress.</p>
+            <a href="/services" class="text-[var(--accent2-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--accent-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-plane text-[var(--accent-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Navette Beauvais</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Transferts pratiques et rapides vers l'Aéroport de Beauvais-Tillé, idéal pour vos vols low-cost.</p>
+            <a href="/services" class="text-[var(--dark-text-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--primary-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-train text-[var(--primary-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Transferts Gares</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Prise en charge depuis toutes les gares parisiennes (Nord, Lyon, Montparnasse) vers l'aéroport ou votre domicile.</p>
+            <a href="/services" class="text-[var(--primary-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--accent2-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-users text-[var(--accent2-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Groupes &amp; Familles</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Véhicules spacieux adaptés pour les voyages en groupe avec tout votre espace bagages nécessaire.</p>
+            <a href="/services" class="text-[var(--accent2-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all p-8 transform hover:-translate-y-2 border-t-4 border-[var(--accent4-color)]">
+            <div class="bg-[var(--light-background-color)] rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <i class="fas fa-briefcase text-[var(--accent4-color)] text-3xl"></i>
+            </div>
+            <h3 class="font-[var(--font-family-heading)] text-2xl font-bold text-[var(--dark-text-color)] mb-4">Transport Professionnel</h3>
+            <p class="text-[var(--gray-text-color)] mb-6 leading-relaxed">Solutions dédiées aux entreprises pour vos déplacements d'affaires avec facturation simplifiée.</p>
+            <a href="/services" class="text-[var(--accent4-color)] font-semibold inline-flex items-center">En savoir plus <i class="fas fa-arrow-right ml-2"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== BENEFITS / WHY CHOOSE US ======== -->
+    <section id="seolhr" class="code-section py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <div class="inline-block bg-[var(--accent2-color)] text-white px-4 py-2 rounded-full text-sm font-semibold mb-4">💡 POURQUOI NOUS CHOISIR ?</div>
+          <h2 class="font-[var(--font-family-heading)] text-4xl lg:text-5xl font-bold text-[var(--dark-text-color)] mb-4">Votre voyage commence avec nous</h2>
+          <p class="text-lg text-[var(--gray-text-color)] max-w-3xl mx-auto">Excellence, ponctualité et confort – Découvrez les avantages qui font la différence</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <!-- Benefit cards preserved -->
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-color)] to-[var(--primary-button-hover-bg-color)] rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-calendar-check text-[var(--primary-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Disponibilité 7j/7</h3>
+                <p class="text-[var(--gray-text-color)]">Service accessible tous les jours de la semaine, y compris jours fériés et week-ends</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent2-color)] to-green-600 rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-car-side text-[var(--accent2-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Véhicules entretenus</h3>
+                <p class="text-[var(--gray-text-color)]">Flotte récente, climatisée et régulièrement contrôlée pour votre confort et sécurité</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent-color)] to-yellow-500 rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-home text-[var(--accent-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Prise en charge à domicile</h3>
+                <p class="text-[var(--gray-text-color)]">On vient vous chercher directement chez vous, à votre hôtel ou à l'adresse de votre choix</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--primary-color)] to-[var(--primary-button-hover-bg-color)] rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-suitcase text-[var(--primary-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Assistance bagages</h3>
+                <p class="text-[var(--gray-text-color)]">Aide au chargement et déchargement de vos bagages pour un voyage sans effort</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent2-color)] to-green-600 rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-user-check text-[var(--accent2-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Chauffeurs professionnels</h3>
+                <p class="text-[var(--gray-text-color)]">Équipe expérimentée, ponctuelle et courtoise pour un service de qualité supérieure</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative group">
+            <div class="absolute inset-0 bg-gradient-to-br from-[var(--accent-color)] to-yellow-500 rounded-2xl transform group-hover:scale-105 transition-transform"></div>
+            <div class="relative bg-white rounded-2xl p-8 m-1">
+              <div class="text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-[var(--light-background-color)] rounded-full mb-4">
+                  <i class="fas fa-tag text-[var(--accent-color)] text-3xl"></i>
+                </div>
+                <h3 class="font-[var(--font-family-heading)] text-xl font-bold text-[var(--dark-text-color)] mb-3">Excellent rapport qualité/prix</h3>
+                <p class="text-[var(--gray-text-color)]">Tarifs compétitifs et transparents, sans frais cachés ni mauvaises surprises</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image Banner -->
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl mt-8">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/a2d85355-48fc-4ad4-f68c-c4183070b100/public"
+               alt="Mini-bus shuttle" class="w-full h-96 object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-[var(--dark-background-color)] to-transparent flex items-end">
+            <div class="p-8 lg:p-12 text-white max-w-3xl">
+              <h3 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-bold mb-4">Voyagez en toute confiance avec notre service de navette premium</h3>
+              <p class="text-lg mb-6 text-[var(--light-background-color)]">Des milliers de clients nous font confiance pour leurs transferts aéroports chaque année</p>
+              <a href="/contact" class="inline-block bg-[var(--accent-color)] text-[var(--dark-text-color)] px-8 py-4 rounded-lg hover:bg-yellow-500 transition-all font-bold transform hover:scale-105">Réserver maintenant</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======== CTA / BOOKING ======== -->
+    <section id="spe2bcn" class="code-section relative py-24 overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/2f4516d5-dcb8-49fd-fc02-5f89a68d9700/public"
+             alt="Airport planes" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-[var(--primary-color)] opacity-95"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="bg-white bg-opacity-10 backdrop-blur-lg rounded-3xl p-12 lg:p-16 border border-white border-opacity-20">
+          <div class="inline-flex items-center justify-center w-20 h-20 bg-[var(--accent-color)] rounded-full mb-8 animate-pulse">
+            <i class="fas fa-plane-departure text-[var(--dark-text-color)] text-4xl"></i>
+          </div>
+
+          <h2 class="font-[var(--font-family-heading)] text-4xl lg:text-5xl font-bold text-white mb-6">Vous avez un vol à prendre ?</h2>
+          <p class="text-xl lg:text-2xl text-[var(--light-background-color)] mb-8 leading-relaxed">Réservez votre navette dès maintenant avec Navette Paris Aéroports</p>
+
+          <!-- Contact Info -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-10">
+            <a href="tel:+33767748185" class="flex items-center gap-3 text-white hover:text-[var(--accent-color)] transition-colors group">
+              <div class="bg-white bg-opacity-20 rounded-full p-4 group-hover:bg-[var(--accent-color)] transition-colors">
+                <i class="fas fa-phone text-2xl"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-sm text-[var(--light-background-color)]">Appelez-nous</p>
+                <p class="text-xl font-bold">+33 7 67 74 81 85</p>
+              </div>
+            </a>
+
+            <div class="hidden sm:block w-px h-16 bg-white bg-opacity-30"></div>
+
+            <div class="flex items-center gap-3 text-white">
+              <div class="bg-white bg-opacity-20 rounded-full p-4">
+                <i class="fas fa-globe text-2xl"></i>
+              </div>
+              <div class="text-left">
+                <p class="text-sm text-[var(--light-background-color)]">Visitez notre site</p>
+                <p class="text-xl font-bold">navette-paris-aeroports.fr</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA Button -->
+          <a href="/contact" class="inline-block bg-[var(--accent-color)] text-[var(--dark-text-color)] px-12 py-5 rounded-xl hover:bg-yellow-500 transition-all font-bold text-xl shadow-2xl transform hover:scale-105">
+            <i class="fas fa-calendar-check mr-2"></i>
+            Réserver maintenant
+          </a>
+
+          <p class="text-sm text-[var(--light-background-color)] mt-6">✅ Devis gratuit • ✅ Réponse rapide • ✅ Sans engagement</p>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 text-[var(--accent-color)] opacity-20 text-6xl pointer-events-none">
+          <i class="fas fa-plane"></i>
+        </div>
+        <div class="absolute bottom-20 right-10 text-[var(--accent-color)] opacity-20 text-6xl pointer-events-none">
+          <i class="fas fa-suitcase-rolling"></i>
+        </div>
+      </div>
+    </section>
+
+<!-- ======== FOOTER ======== -->
+<footer id="global-footer" class="code-section bg-[var(--dark-background-color)] text-white pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <!-- Company Info -->
+      <div class="lg:col-span-2">
+        <a href="#s7wfn" class="inline-block mb-6">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/08a55c3a-0674-447e-27b1-c5b3a70e7200/publicContain" alt="Navette Aéroport Paris" class="h-24">
+        </a>
+        <p class="text-[var(--light-background-color)] mb-6 leading-relaxed max-w-md">
+          Service de navette aéroport fiable vers CDG, Orly et Beauvais. Disponible 7j/7 pour
+          particuliers et professionnels en Île-de-France.
+        </p>
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <i class="fas fa-map-marker-alt text-[var(--accent-color)]"></i>
+            <span class="text-sm">17 Rue de la Renardière, 93100 Montreuil</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fas fa-phone text-[var(--accent-color)]"></i>
+            <a href="tel:+33767748185" class="text-sm hover:text-[var(--accent-color)] transition-colors">+33 7 67 74 81 85</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fas fa-star text-[var(--accent-color)]"></i>
+            <span class="text-sm">Note client : 4,6/5 (33 avis)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-[var(--font-family-heading)] text-lg font-bold mb-6 text-[var(--accent-color)]">Navigation</h3>
+        <ul class="space-y-3">
+          <li><a href="#s7wfn" class="text-[var(--light-background-color)] hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Home</a></li>
+          <li><a href="#ss1syii" class="text-[var(--light-background-color)] hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Services</a></li>
+          <li><a href="#sgsn4e" class="text-[var(--light-background-color)] hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> About Us</a></li>
+          <li><a href="#spe2bcn" class="text-[var(--light-background-color)] hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Pricing</a></li>
+          <li><a href="#reservation" class="text-[var(--light-background-color)] hover:text-white transition-colors flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Contact &amp; Reservation</a></li>
+        </ul>
+      </div>
+
+      <!-- Services list -->
+      <div>
+        <h3 class="font-[var(--font-family-heading)] text-lg font-bold mb-6 text-[var(--accent-color)]">Nos Services</h3>
+        <ul class="space-y-3">
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-plane-departure text-xs mr-2 mt-1"></i> Navette CDG</li>
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-plane-arrival text-xs mr-2 mt-1"></i> Navette Orly</li>
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-plane text-xs mr-2 mt-1"></i> Navette Beauvais</li>
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-train text-xs mr-2 mt-1"></i> Transferts Gares</li>
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-users text-xs mr-2 mt-1"></i> Groupes &amp; Familles</li>
+          <li class="text-[var(--light-background-color)] text-sm flex items-start"><i class="fas fa-briefcase text-xs mr-2 mt-1"></i> Transport Professionnel</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider -->
+    <div class="border-t border-white border-opacity-20 pt-8">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-[var(--light-background-color)] text-center md:text-left">Navette Paris Aéroports © 2025 – Tous droits réservés<br class="sm:hidden">Service de navette aéroport – Montreuil &amp; Île-de-France</p>
+        <div class="flex gap-6 text-sm">
+          <a href="#" class="text-[var(--light-background-color)] hover:text-white transition-colors">Mentions légales</a>
+          <span class="text-[var(--light-background-color)]">•</span>
+          <a href="#" class="text-[var(--light-background-color)] hover:text-white transition-colors">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </div> <!-- /.frame-root -->
+
+  <!-- Optional lightweight local script for interactive parts: mobile menu toggle -->
+  <script>
+    (function() {
+      const toggle = document.getElementById('mobileMenuToggle');
+      const menu = document.getElementById('mobileMenu');
+
+      if (!toggle || !menu) return;
+
+      toggle.addEventListener('click', function() {
+        const isHidden = menu.classList.toggle('hidden');
+        // Update ARIA
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        menu.setAttribute('aria-hidden', String(isHidden));
+      });
+
+      // Close mobile menu when clicking outside (optional)
+      document.addEventListener('click', function(e) {
+        if (!menu.contains(e.target) && !toggle.contains(e.target) && !menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+          toggle.setAttribute('aria-expanded', 'false');
+          menu.setAttribute('aria-hidden', 'true');
+        }
+      });
+
+      // Ensure links in mobile menu close it after click
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.setAttribute('aria-hidden', 'true');
+      }));
+    })();
+  </script>
+
+</body>
+</html>
